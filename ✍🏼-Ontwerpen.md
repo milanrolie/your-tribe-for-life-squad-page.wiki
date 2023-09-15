@@ -23,7 +23,7 @@ Op de overzichtpagina ben ik verantwoordelijk voor design van de header, in de h
 
 ***
 
-.....
+Dit is het eerste design wat ik heb gemaakt voor de personal page, op dit design heb ik feedback gekregen van Milan en heb ik dit verwerkt in het laatste design.
 
 
 > <img width="50%" alt="Scherm­afbeelding 2023-09-14 om 12 27 29" src="https://github.com/milanrolie/your-tribe-for-life-squad-page/assets/62908209/c0172e0f-efbf-4ec4-bef0-4c575f516534">
