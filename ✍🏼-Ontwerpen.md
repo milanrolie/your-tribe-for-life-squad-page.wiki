@@ -1,5 +1,3 @@
-## Tim 
-
 ### Inspiratie opdoen 
 
 Ik ben begonnen met het op doen van inspiratie, dit heb ik gedaan op de website van [awwwards](https://www.awwwards.com/), ik heb een collectie gemaakt van tien designs en deze opgeslagen zodat ik deze met Milan kon delen. Dit is de [collectie](https://www.awwwards.com/DikkeTimo/collections/oveviewpage/)
