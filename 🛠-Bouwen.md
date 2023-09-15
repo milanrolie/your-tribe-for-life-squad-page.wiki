@@ -50,5 +50,45 @@ Om een personal page te maken heb ik in de documentatie van Prismic kunnen vinde
 
 <img width="20%" alt="Scherm­afbeelding 2023-09-15 om 09 47 21" src="https://github.com/milanrolie/your-tribe-for-life-squad-page/assets/62908209/bf6ea0c8-b3af-44c2-b0c8-19d36143b07f">
 
+***
+
+#### Sorteer optie
+
+Op onze squadpage hebben wij een sorteer optie gemaakt waarin je kan kiezen tussen squad a en b. De prevent default zorgt ervoor dat de pagina herladen wordt als je sorteert.
+
+```js
+    const filterLinks = document.querySelectorAll(".filter-link");
+    const squadMembers = document.querySelectorAll(".squad-member");
+
+    filterLinks.forEach((link) => {
+      link.addEventListener("click", () => {
+        const filterValue = link.getAttribute("data-filter");
+
+        squadMembers.forEach((member) => {
+          const squad = member.getAttribute("data-squad");
+          if (filterValue === "all" || squad === filterValue) {
+            member.style.display = "block";
+          } else {
+            member.style.display = "none";
+          }
+          event.preventDefault();
+        });
+      });
+    });
+```
+```html
+<div class="container_filter">
+  <a href="#" class="filter-link" data-filter="all">ALLE</a>
+  <a href="#" class="filter-link" data-filter="Squad A">SQUAD A</a>
+  <a href="#" class="filter-link" data-filter="Squad B">SQUAD B</a>
+</div>
+<h3>Op deze pagina kun je alle squadmembers vinden.</h3>
+<ul>
+  {#each Array(4) as _}
+    {#each list.items as item}
+      <li class="squad-member" data-squad={item.Squad_Member.data.squad}>
+```
+
+
 
 
