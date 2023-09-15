@@ -20,6 +20,8 @@ Op de overzichtpagina ben ik verantwoordelijk voor design van de header, in de h
 
 > <img width="50%" alt="Scherm­afbeelding 2023-09-14 om 12 27 08" src="https://github.com/milanrolie/your-tribe-for-life-squad-page/assets/62908209/d15c0624-6f0a-4791-b928-150d0230c584">
 
+<img width="694" alt="image" src="https://github.com/milanrolie/your-tribe-for-life-squad-page/assets/112857190/f899f4e9-ffea-44c8-abea-6f935c923c5b">
+
 
 ***
 
