@@ -23,7 +23,7 @@ Op de overzichtpagina ben ik verantwoordelijk voor design van de header, in de h
 
 ***
 
-Dit is het eerste design wat ik heb gemaakt voor de personal page, op dit design heb ik feedback gekregen van Milan en heb ik dit verwerkt in het laatste design.
+Dit is het eerste design wat ik heb gemaakt voor de personal page, op dit design heb ik feedback gekregen van Milan en heb ik dit verwerkt in het laatste design. De feedback die ik kreeg was om toch nog meer op de witruimte te letten en titel groter te maken.
 
 
 > <img width="50%" alt="Scherm­afbeelding 2023-09-14 om 12 27 29" src="https://github.com/milanrolie/your-tribe-for-life-squad-page/assets/62908209/c0172e0f-efbf-4ec4-bef0-4c575f516534">
@@ -31,7 +31,7 @@ Dit is het eerste design wat ik heb gemaakt voor de personal page, op dit design
 
 ***
 
-.......
+Zoals je hier kan zien heb ik design verbeterd doormiddel van de feedback, witruimte klopt nu meer en er zit meer detail in. Ik ben blij met het resultaat.
 
 
 > <img width="50%" alt="Scherm­afbeelding 2023-09-14 om 12 27 48" src="https://github.com/milanrolie/your-tribe-for-life-squad-page/assets/62908209/c2b59102-d477-4505-9eec-d7fd2a0e1675">
