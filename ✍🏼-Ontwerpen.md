@@ -31,7 +31,7 @@ Dit is het eerste design wat ik heb gemaakt voor de personal page, op dit design
 
 ***
 
-Zoals je hier kan zien heb ik design verbeterd doormiddel van de feedback, witruimte klopt nu meer en er zit meer detail in. Ik ben blij met het resultaat.
+Zoals je hier kan zien heb ik het design verbeterd doormiddel van de feedback, witruimte is op meer plekken hetzelfde en er zit meer detail in. Ik ben blij met het resultaat.
 
 
 > <img width="50%" alt="Scherm­afbeelding 2023-09-14 om 12 27 48" src="https://github.com/milanrolie/your-tribe-for-life-squad-page/assets/62908209/c2b59102-d477-4505-9eec-d7fd2a0e1675">
