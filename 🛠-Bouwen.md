@@ -17,7 +17,7 @@ bronnen:
 #### Components
 
 
-We werken met verschillende components, ik heb bijvoorbeeld de header gemaakt dus er is een apart header.svelte. Hierdoor kunnen we makkelijk zelf een component maken zonder dat je in iemand anders file zit.
+We werken met verschillende components, ik heb bijvoorbeeld de header gemaakt dus is er een aparte header.svelte. Hierdoor kunnen we makkelijk zelf een component maken zonder dat je in iemand anders file zit.
 
 > <img width="20%" alt="Scherm­afbeelding 2023-09-15 om 09 40 00" src="https://github.com/milanrolie/your-tribe-for-life-squad-page/assets/62908209/64f27fcf-2feb-4b0b-89f8-19f2a7bb1c57">
 
