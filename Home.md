@@ -8,4 +8,4 @@
 
 * 🖲 [Testen](https://github.com/milanrolie/your-tribe-for-life-squad-page/wiki/🖲-Testen)
 
-* 💭 [Feedback](https://github.com/milanrolie/your-tribe-for-life-squad-page/wiki/Feedback)
+* 💭 [Kampvuur sessie](https://github.com/milanrolie/your-tribe-for-life-squad-page/wiki/Feedback)
