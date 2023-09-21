@@ -13,4 +13,4 @@ Voor het testen hebben gebruik gemaakt van lighthouse en html validator. Hierond
 ***
 
 
-Daarbij hebben wij een getest doormiddel van tabben door de website, dit werkte naar behoren.
+Daarbij hebben wij een getest gedaan doormiddel van tabben door de website, dit werkte naar behoren.
