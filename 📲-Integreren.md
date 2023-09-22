@@ -1,2 +1,2 @@
 Het integreren van de website ging soepel dmv netlify, geen errors of andere problemen die zich voordeden. De website is te vinden op: 
-[website squadpage](https://squadpage.netlify.app/#)
+[website squadpage](https://squadpage.netlify.app/#) Verder kun je met Netlify al snel problemen binnen je code vinden door de errors die je krijgt op het moment dat de website niet live gaat.
