@@ -90,5 +90,35 @@ Op onze squadpage hebben wij een sorteer optie gemaakt waarin je kan kiezen tuss
 ```
 
 
+#### Ingewikkeld hover effect 
+
+Wij wilde een interessant hover effect plaatsten in onze lijst weergave. Een 'normale' CSS hover werkte helaas niet omdat de animatie van de hover stopt op het moment dat de muis het element verlaat en dit zagen wij als een probleem. Hiervoor heb ik onderzoek gedaan naar de mogelijkheden die er zijn om een animatie on hover volledig af te laten spelen ook al verlaat de muis het element vroegtijdig. 
+
+Wij hebben hier een oplossing gevonden waar wij gebruik maken van Javascript code hieronder: 
+
+``` javascript
+  const hoverLi = document.querySelectorAll("li");
+
+    hoverLi.forEach((li) => {
+      const background = li.querySelector(".background");
+      const textAnimation = li.querySelector(".member-name");
+
+      li.addEventListener("mouseenter", function (e) {
+        background.classList.add("animated");
+        textAnimation.classList.add("textRight");
+      });
+
+      li.addEventListener("mouseleave", function (e) {
+        setTimeout(() => {
+          background.classList.remove("animated");
+          textAnimation.classList.remove("textRight");
+        }, 200);
+      });
+    });
+```
+
+De class animated wordt toegevoegd aan het background element op het moment dat de muis het element in gaat met een mouseenter. Als de muis het element verlaat wordt er een timeout in start gezet die net zo lang duurt als de animatie waardoor deze volledig wordt afgespeeld en je een super smooth effect krijgt. 
+
+
 
 
